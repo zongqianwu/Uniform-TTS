@@ -20,12 +20,12 @@ client = OpenAI(
 
 ### Uniform-C-Z
 ```
-PYTHONIOENCODING=utf-8 python Uniform-C-Z.py --dataset=aime24 --limit_dataset=0 > D:/Log/aime24_Uniform-C-(Z)_4omini_4per_1.log 2>&1
+PYTHONIOENCODING=utf-8 python Uniform-C-Z.py --dataset=aime24 --limit_dataset=0 > D:/Log/aime24_Uniform-C-Z_4omini_4per_1.log 2>&1
 ```
 
 ### Uniform-C-F
 ```
-PYTHONIOENCODING=utf-8 python Uniform-C-F.py --dataset=aime24 --limit_dataset=0 > D:/Log/aime24_Uniform-C-(F)_4omini_4per_1.log 2>&1
+PYTHONIOENCODING=utf-8 python Uniform-C-F.py --dataset=aime24 --limit_dataset=0 > D:/Log/aime24_Uniform-C-F_4omini_4per_1.log 2>&1
 ```
 
 
